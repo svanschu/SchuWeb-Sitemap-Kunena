@@ -1,0 +1,31 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Binary operation "\*" between int\<1, max\> and string results in an error\.$#'
+			identifier: binaryOp.invalid
+			count: 1
+			path: ../src/kunena/src/Extension/Kunena.php
+
+		-
+			message: '#^Method SchuWeb\\Plugin\\SchuWeb_Sitemap\\Kunena\\Extension\\Kunena\:\:onGetTree\(\) with return type void returns null but should not return anything\.$#'
+			identifier: return.void
+			count: 4
+			path: ../src/kunena/src/Extension/Kunena.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(TreePrepareEvent  Event object\)\: Unexpected token "Event", expected variable at offset 84 on line 4$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: ../src/kunena/src/Extension/Kunena.php
+
+		-
+			message: '#^Parameter &\$link by\-ref type of method SchuWeb\\Plugin\\SchuWeb_Sitemap\\Kunena\\Extension\\Kunena\:\:checkItemID\(\) expects string, Joomla\\CMS\\Uri\\Uri\|string given\.$#'
+			identifier: parameterByRef.type
+			count: 1
+			path: ../src/kunena/src/Extension/Kunena.php
+
+		-
+			message: '#^Path in require_once\(\) "/joomla/administrator/components/com_kunena/api/api\.php" is not a file or it does not exist\.$#'
+			identifier: requireOnce.fileNotFound
+			count: 1
+			path: ../src/kunena/src/Extension/Kunena.php
