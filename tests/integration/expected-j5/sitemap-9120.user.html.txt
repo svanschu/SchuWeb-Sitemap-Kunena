@@ -1,0 +1,4 @@
+# SW Test Kunena
+SW Kunena -> /index.php/sw-kunena-menu
+  SW KU Public -> /index.php/sw-kunena-menu/sw-ku-public
+    SW Topic Public -> /index.php/sw-kunena-menu/sw-ku-public/9120-sw-topic-public

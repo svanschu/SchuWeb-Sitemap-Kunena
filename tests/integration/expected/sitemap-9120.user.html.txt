@@ -1,0 +1,8 @@
+# SW Test Kunena
+SW Kunena -> /index.php/sw-kunena-menu
+  SW KU Public -> /index.php/sw-kunena-menu/sw-ku-public
+    SW Topic Public -> /index.php/sw-kunena-menu/sw-ku-public/9120-sw-topic-public
+  SW KU Registered -> /index.php/sw-kunena-menu/sw-ku-registered
+    SW Topic In Reg Cat -> /index.php/sw-kunena-menu/sw-ku-registered/9123-sw-topic-in-reg-cat
+  SW KU Child -> /index.php/sw-kunena-menu/sw-ku-child
+    SW Topic In Child -> /index.php/sw-kunena-menu/sw-ku-child/9124-sw-topic-in-child

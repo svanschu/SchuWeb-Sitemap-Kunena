@@ -1,0 +1,3 @@
+{BASE}/index.php/sw-kunena-menu | changefreq=weekly | priority=0.5
+{BASE}/index.php/sw-kunena-menu/sw-ku-public | changefreq=weekly | priority=0.5
+{BASE}/index.php/sw-kunena-menu/sw-ku-public/9120-sw-topic-public | changefreq=weekly | priority=0.5
