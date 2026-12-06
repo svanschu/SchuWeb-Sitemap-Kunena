@@ -143,7 +143,7 @@ class Kunena extends CMSPlugin implements SubscriberInterface
             $days = $this->params->get( 'max_age', '');
             $params['days'] = false;
             if (intval($days))
-                $params['days'] = ($sitemap->now - (intval($days) * 86400));
+                $params['days'] = Factory::getDate()->toUnix() - (intval($days) * 86400);
         }
 
         $params['table_prefix'] = '#__kunena';
