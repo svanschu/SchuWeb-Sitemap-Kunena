@@ -2,3 +2,4 @@
 SW Kunena -> /index.php/sw-kunena-menu
   SW KU Public -> /index.php/sw-kunena-menu/sw-ku-public
     SW Topic Public -> /index.php/sw-kunena-menu/sw-ku-public/9120-sw-topic-public
+    SW Topic Long -> /index.php/sw-kunena-menu/sw-ku-public/9126-sw-topic-long

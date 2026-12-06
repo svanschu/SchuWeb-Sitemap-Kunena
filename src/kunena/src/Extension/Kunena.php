@@ -239,7 +239,7 @@ class Kunena extends CMSPlugin implements SubscriberInterface
             }
 
             $config = KunenaFactory::getConfig();
-            $msgPerPage = $config->messagesPerPage;
+            $msgPerPage = max(1, (int) $config->messagesPerPage);
 
             foreach ($topics as $topic) {
                 $node = new \stdClass;
@@ -268,16 +268,16 @@ class Kunena extends CMSPlugin implements SubscriberInterface
                 if (!isset($parent->subnodes))
                     $parent->subnodes = new \stdClass();
 
-                // Pagination will not work with K2.0, revisit this when that version is out and stable
-                if ($params['include_pagination'] && isset($topic->msgcount) && $topic->msgcount > $msgPerPage) {
-                    $threadPages = ceil($topic->msgcount / $msgPerPage);
+                // Further pages of long topics, with the same URL as Kunena's own page links (limitstart only)
+                if ($params['include_pagination'] && (int) $topic->posts > $msgPerPage) {
+                    $threadPages = (int) ceil($topic->posts / $msgPerPage);
                     for ($i = 2; $i <= $threadPages; $i++) {
                         $subnode = new \stdclass;
                         $subnode->id = $node->id;
-                        $id = $subnode->uid = $node->uid . 'p' . $i;
+                        $pageId = $subnode->uid = $node->uid . 'p' . $i;
                         $subnode->name = "[$i]";
                         $subnode->seq = $i;
-                        $subnode->link = $node->link . '&limit=' . $msgPerPage . '&limitstart=' . (($i - 1) * $msgPerPage);
+                        $subnode->link = $node->link . '&limitstart=' . (($i - 1) * $msgPerPage);
                         $subnode->browserNav = $node->browserNav;
                         $subnode->priority = $node->priority;
                         $subnode->changefreq = $node->changefreq;
@@ -288,7 +288,7 @@ class Kunena extends CMSPlugin implements SubscriberInterface
                         if (!isset($node->subnodes))
                             $node->subnodes = new \stdClass();
 
-                        $node->subnodes->$id = $subnode;
+                        $node->subnodes->$pageId = $subnode;
                     }
                 }
 

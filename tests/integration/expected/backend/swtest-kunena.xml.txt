@@ -1,3 +1,6 @@
 {BASE}/index.php/sw-kunena-menu/sw-kunena | changefreq=weekly | priority=0.5
 {BASE}/index.php/sw-kunena-menu/sw-ku-public | changefreq=weekly | priority=0.5
 {BASE}/index.php/sw-kunena-menu/sw-ku-public/9120-sw-topic-public | changefreq=weekly | priority=0.5
+{BASE}/index.php/sw-kunena-menu/sw-ku-public/9126-sw-topic-long | changefreq=weekly | priority=0.5
+{BASE}/index.php/sw-kunena-menu/sw-ku-public/9126-sw-topic-long?start=6 | changefreq=weekly | priority=0.5
+{BASE}/index.php/sw-kunena-menu/sw-ku-public/9126-sw-topic-long?start=12 | changefreq=weekly | priority=0.5

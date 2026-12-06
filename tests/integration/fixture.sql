@@ -33,6 +33,8 @@ VALUES
     -- guest: no (in the registered category)
     (9123, 9122, 'SW Topic In Reg Cat', 0, 1, 0, 0, @t, 0, @t, ''),
     (9124, 9123, 'SW Topic In Child',   0, 1, 0, 0, @t, 0, @t, ''),
+    -- XML: pages 2 and 3 (13 posts, 6 per page), with the limitstart of Kunena's own page links (#kunena pagination)
+    (9126, 9121, 'SW Topic Long',       0, 13, 0, 0, @t, 0, @t, ''),
     -- nobody (in the unpublished category)
     (9125, 9124, 'SW Topic In Unpub',   0, 1, 0, 0, @t, 0, @t, '');
 
