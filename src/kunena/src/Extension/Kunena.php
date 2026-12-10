@@ -304,7 +304,7 @@ class Kunena extends CMSPlugin implements SubscriberInterface
      *
      * @return bool
      *
-     * @since __BUMP_VERSION__
+     * @since 5.2.2
      */
     private static function isKunenaActiveAndLoaded(): bool
     {
