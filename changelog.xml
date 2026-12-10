@@ -2,6 +2,28 @@
     <changelog>
         <element>schuweb_sitemap_kunena</element>
         <type>component</type>
+        <version>5.2.2</version>
+        <fix>
+            <item>fix plugin not adding anything with Kunena 7</item>
+            <item>fix non-public categories and topics in the XML sitemap (security, SchuWeb-Sitemap#103)</item>
+            <item>fix category and topic URLs with Itemid=0</item>
+            <item>fix option max age without effect (#1)</item>
+            <item>fix pages of long topics never added to the XML sitemap</item>
+        </fix>
+        <addition>
+            <item>add Joomla 6 support</item>
+        </addition>
+        <change>
+        </change>
+        <remove>
+        </remove>
+        <note>
+            <item>requires PHP 8.1 or newer</item>
+        </note>
+    </changelog>
+    <changelog>
+        <element>schuweb_sitemap_kunena</element>
+        <type>component</type>
         <version>5.2.1</version>
         <fix>
             <item>fix deprecated getDbo()</item>
